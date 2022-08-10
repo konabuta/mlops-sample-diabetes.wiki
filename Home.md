@@ -1,11 +1,17 @@
 # Coding Guidelines
 
 ## Python and Docstrings Style
-We use black as a code formatter and flake8 for style checking, and pre-commit for the automatic format toolchain.
-- install pre-commit
-```bash
-$ pip install pre-commit
+We use black as a code formatter and flake8 for style checking, and pre-commit for the automatic format toolchain. You could run pre-commit install to install pre-commit so that pre-commit will run on every commit. You could also manually run pre-commit by executing:
+
 ```
+pre-commit run --all-files
+```
+
+In general, we involve autoflake, add-trailing-comma, black, isort, and flake8 in the pre-commit. To find the detailed configuration of each tool:
+
+black and isort: .github/linters/pyproject.toml
+flake8: .github/linters/tox.ini
+We have an identical workflow to check codes on Github. Any pull request without passing all checks will be denied.
 
 
 ## The Zen of Python
