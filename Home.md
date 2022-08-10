@@ -1,5 +1,13 @@
 # Coding Guidelines
 
+## Python and Docstrings Style
+We use black as a code formatter and flake8 for style checking, and pre-commit for the automatic format toolchain.
+- install pre-commit
+```bash
+$ pip install pre-commit
+```
+
+
 ## The Zen of Python
 We should follow [PEP 20 - The Zen of Python](https://peps.python.org/pep-0020/) when writing python codes.
 
