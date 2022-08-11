@@ -9,8 +9,9 @@ pre-commit run --all-files
 
 In general, we involve autoflake, add-trailing-comma, black, isort, and flake8 in the pre-commit. To find the detailed configuration of each tool:
 
-black and isort: .github/linters/pyproject.toml
-flake8: .github/linters/tox.ini
+- black and isort: .github/linters/pyproject.toml
+- flake8: .github/linters/tox.ini
+
 We have an identical workflow to check codes on Github. Any pull request without passing all checks will be denied.
 
 
